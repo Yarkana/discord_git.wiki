@@ -17,6 +17,10 @@ discord_client_id = 디스코드 봇 애플리케이션 id
 
 guildid = 서버 id
 
+## db
+db는 전역변수들을 모아놓은 파일입니다.
+db에서 변수를 꺼내고 저장합니다.
+
 ## root의 주요파일들
 ### deploy-commands.js
 슬래쉬 커맨드를 디스코드 서버에 등록하는 파일입니다.
