@@ -31,7 +31,7 @@ root에서 node deploy-commands 를 통해 실행시킬 수 있습니다.
 
 테스트파일입니다.
 
-### embedD
+### [[embedD]]
 봇의 프로필을 띄웁니다.
 
 const { EmbedBuilder } = require('discord.js'); 를 통해 엠베드 빌더를 선언해야합니다.
